@@ -1,0 +1,48 @@
+classDiagram
+    class ItemCatalogo {
+        <<abstract>>
+        +titulo: str
+        +preco: float
+        +exibir_detalhes()*
+    }
+
+    class Livro {
+        +autor: str
+        -__estoque: int
+        +isbn: str
+        +editora: str
+        +ano_publicacao: int
+        +descricao: str
+        +imagem: str
+        +categoria_id: int
+        +exibir_detalhes()
+        +get_estoque()
+        +atualizar_estoque(quantidade)
+        +estoque_disponivel()
+        +validar()
+        -__validar_isbn()
+    }
+
+    class Usuario {
+        +nome: str
+        +email: str
+        +exibir_dados()
+    }
+
+    class Administrador {
+        +exibir_dados()
+    }
+
+    class Categoria {
+        +nome: str
+        +exibir_detalhes()
+    }
+
+    class Catalogo {
+        +buscar(titulo, autor, categoria)
+    }
+
+    ItemCatalogo <|-- Livro
+    Usuario <|-- Administrador
+    Catalogo ..> Livro
+    Livro --> Categoria

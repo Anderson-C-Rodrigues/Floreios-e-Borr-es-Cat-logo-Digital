@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do Livro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topo">
+        <div class="logo">
+            <h1>Floreios & Borrões</h1>
+            <p>Detalhes do acervo</p>
+        </div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="login.html">Administração</a>
+        </nav>
+    </header>
+
+    <main class="detalhes-container">
+        <div class="detalhes-capa">
+            <img id="imagemLivro" src="" alt="Capa do livro">
+        </div>
+
+        <section class="detalhes-info">
+            <span id="categoriaLivro" class="tag"></span>
+            <h2 id="tituloLivro">Carregando...</h2>
+            <p><strong>Autor:</strong> <span id="autorLivro"></span></p>
+            <p><strong>ISBN:</strong> <span id="isbnLivro"></span></p>
+            <p><strong>Editora:</strong> <span id="editoraLivro"></span></p>
+            <p><strong>Ano:</strong> <span id="anoLivro"></span></p>
+            <p><strong>Preço:</strong> R$ <span id="precoLivro"></span></p>
+            <p><strong>Estoque:</strong> <span id="estoqueLivro"></span></p>
+            <h3>Sinopse</h3>
+            <p id="descricaoLivro"></p>
+            <a href="catalogo.html" class="botao botao-dourado">Voltar ao Catálogo</a>
+        </section>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/detalhes.js"></script>
+</body>
+</html>

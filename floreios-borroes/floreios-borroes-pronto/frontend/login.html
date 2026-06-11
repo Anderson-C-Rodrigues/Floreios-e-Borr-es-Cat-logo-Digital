@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Administrativo | Floreios & Borrões</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-body">
+    <main class="login-page">
+        <section class="login-card">
+            <div class="login-marca">
+                <span class="ornamento">✦</span>
+                <h1>Floreios & Borrões</h1>
+                <p>Área Administrativa</p>
+            </div>
+
+            <form id="loginForm" class="login-form">
+                <label for="email">E-mail</label>
+                <input id="email" type="email" placeholder="admin@floreioseborroes.com" required>
+
+                <label for="senha">Senha</label>
+                <input id="senha" type="password" placeholder="Digite sua senha" required>
+
+                <button type="submit" class="botao botao-login">Entrar no Painel</button>
+            </form>
+
+            <p id="mensagemLogin" class="mensagem-login"></p>
+
+            <div class="login-ajuda">
+                <p><strong>Login de teste:</strong></p>
+                <p>admin@floreioseborroes.com</p>
+                <p>Senha: 123456</p>
+            </div>
+
+            <a class="voltar-home" href="index.html">← Voltar para a página inicial</a>
+        </section>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo | Floreios & Borrões</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topo">
+        <div class="logo">
+            <h1>Floreios & Borrões</h1>
+            <p>Catálogo digital</p>
+        </div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="login.html">Administração</a>
+        </nav>
+    </header>
+
+    <section class="pagina-titulo">
+        <h2>Nosso Catálogo</h2>
+        <p>Pesquise por título, autor ou categoria e veja a disponibilidade em estoque.</p>
+    </section>
+
+    <section class="filtros">
+        <input type="text" id="busca" placeholder="Buscar por título, autor ou gênero">
+        <select id="categoria">
+            <option value="">Todas as categorias</option>
+        </select>
+        <button onclick="buscarLivros()" class="botao">Pesquisar</button>
+        <button onclick="limparBusca()" class="botao botao-claro">Limpar</button>
+    </section>
+
+    <section class="secao">
+        <div id="mensagem-catalogo" class="mensagem"></div>
+        <div id="lista-livros" class="livros-grid"></div>
+    </section>
+
+    <footer>
+        <p>© 2026 Floreios & Borrões</p>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/catalogo.js"></script>
+</body>
+</html>
